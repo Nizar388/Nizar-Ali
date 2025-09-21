@@ -1,0 +1,78 @@
+/* ====== إعدادات عامة ====== */
+body {
+    font-family: 'Tajawal', sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+/* ====== الهيدر ====== */
+header .logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+/* ====== نموذج تسجيل الدخول ====== */
+
+form {
+    border-radius: 12px;
+    background: #fff;
+    max-width: 700px ;
+    margin: auto;
+}
+
+form h2 {
+    font-weight: bold;
+    color: #222;
+}
+
+form label {
+    font-weight: bold;
+}
+
+form input {
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+form input:focus {
+    border-color: #ff8800;
+    box-shadow: 0 0 5px rgba(255, 136, 0, 0.4);
+    outline: none;
+}
+
+/* ====== زر تسجيل الدخول ====== */
+form button {
+    background-color: #ff8800;
+    border: none;
+    border-radius: 8px;
+    padding: 10px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+form button:hover {
+    background-color: #e67600;
+}
+
+/* ====== الرابط أسفل النموذج ====== */
+form p {
+    font-size: 0.95rem;
+}
+
+form p a {
+    text-decoration: none;
+    font-weight: bold;
+}
+
+form p a:hover {
+    color: #e67600 !important;
+}
+
+/* ====== الفوتر ====== */
+footer {
+    font-size: 0.9rem;
+   
+}

@@ -1,0 +1,98 @@
+/* ====== إعدادات عامة ====== */
+body {
+    font-family: 'Tajawal', sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+/* ====== الهيدر ====== */
+header .logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+    
+}
+
+/* ====== العناوين ====== */
+h2 {
+    font-weight: bold;
+    margin-bottom: 20px;
+    text-align: right;
+    color: #222;
+}
+
+/* ====== الجدول ====== */
+.table {
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1) ;
+}
+
+.table thead {
+    background-color: #343a40;
+    color: white;
+}
+
+.table td, 
+.table th {
+    vertical-align: middle;
+    font-size: 1rem;
+}
+
+/* ====== صور الكتب داخل الجدول ====== */
+.table img {
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+.table img:hover {
+    transform: scale(1.1);
+}
+
+/* ====== زر الإضافة للسلة ====== */
+.add-offer {
+    background-color: #ff8800;
+    border: none;
+    border-radius: 8px;
+    padding: 6px 12px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+.add-offer:hover {
+    background-color:#e67600  !important;
+}
+
+/* ====== الفوتر ====== */
+footer {
+    font-size: 0.9rem;
+}
+
+/* زر السلة */
+#cart-btn {
+    font-weight: bold;
+    border-radius: 8px;
+    position: relative;
+    left: 5px;
+}
+
+/* القائمة المنسدلة */
+#cart-dropdown {
+    display: none;
+    position: absolute;
+    left: 200px !important;
+    top: 120%;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    z-index: 1000;
+}
+
+#cart-dropdown.show {
+    display: block;
+}
+
+#cart-list li {
+    font-size: 0.9rem;
+    border-bottom: 1px solid #ddd;
+    padding: 5px 0;
+}

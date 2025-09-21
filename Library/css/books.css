@@ -1,0 +1,63 @@
+/* ====== إعدادات عامة ====== */
+body {
+    font-family: 'Tajawal', sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+/* ====== الهيدر ====== */
+header .logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+/* ====== العناوين ====== */
+h2 {
+    font-weight: bold;
+    margin-bottom: 20px;
+    text-align: right;
+    color: #222;
+}
+
+/* ====== البطاقات (الكتب) ====== */
+.card {
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.15);
+}
+.card img {
+    height: 300px;
+    object-fit: cover;
+}
+.card-title {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #333;
+}
+.card-text {
+    font-size: 0.95rem;
+    color: #555;
+}
+
+/* ====== زر التفاصيل ====== */
+.btn-primary {
+    background-color: #ff8800;
+    border: none;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+}
+.btn-primary:hover {
+    background-color: #e67600 !important;
+}
+
+/* ====== الفوتر ====== */
+footer {
+    font-size: 0.9rem;
+}

@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>المكتبة الإلكترونية</title>
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/style.css" />
+    <!-- Font Awesome للأيقونات -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <!-- Bootstrap -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
+  </head>
+  <body>
+    <!-- ====== الهيدر ====== -->
+    <header class="p-3 bg-dark text-white">
+      <div class="container d-flex justify-content-between align-items-center">
+        <h1 class="logo">📚 مكتبتي</h1>
+        <form class="d-flex">
+          <input
+            type="text"
+            class="form-control me-2"
+            placeholder="ابحث عن كتاب..." />
+          <button class="btn btn-warning">بحث</button>
+        </form>
+      </div>
+    </header>
+
+    <!-- ====== شريط التنقل ====== -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">الرئيسية</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav me-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="books.html" target="_blank">الكتب</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="offers.html" target="_blank">العروض</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html" target="_blank"
+                >تواصل معنا</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="login.html" target="_blank"
+                >تسجيل الدخول</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="signup.html" target="_blank"
+                >إنشاء حساب</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ====== السلايدر (WowSlider Placeholder) ====== -->
+    <section class="container my-4">
+      <div class="row justify-content-center">
+        <div class="col-md-6">
+          <div
+            id="carouselBooks"
+            class="carousel slide"
+            data-bs-ride="carousel">
+            <div class="carousel-inner text-center">
+              <div class="carousel-item active">
+                <img
+                  src="https://m.media-amazon.com/images/I/91bYsX41DVL.jpg"
+                  class="d-block img-fluid mx-auto"
+                  style="max-width: 300px"
+                  alt="Atomic Habits" />
+              </div>
+              <div class="carousel-item">
+                <img
+                  src="https://m.media-amazon.com/images/I/81bsw6fnUiL.jpg"
+                  class="d-block img-fluid mx-auto"
+                  style="max-width: 300px"
+                  alt="Rich Dad Poor Dad" />
+              </div>
+              <div class="carousel-item">
+                <img
+                  src="https://m.media-amazon.com/images/I/71t4GuxLCuL.jpg"
+                  class="d-block img-fluid mx-auto"
+                  style="max-width: 300px"
+                  alt="Subtle Art of Not Giving" />
+              </div>
+            </div>
+
+            <!-- أزرار التنقل -->
+            <button
+              class="carousel-control-prev"
+              type="button"
+              data-bs-target="#carouselBooks"
+              data-bs-slide="prev">
+              <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button
+              class="carousel-control-next"
+              type="button"
+              data-bs-target="#carouselBooks"
+              data-bs-slide="next">
+              <span class="carousel-control-next-icon"></span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== المحتوى الرئيسي ====== -->
+    <main class="container my-5">
+      <h2 class="mb-4">الكتب الأكثر مبيعًا</h2>
+      <div class="row">
+        <!-- الكتاب الأول -->
+        <div class="col-md-3">
+          <div class="card shadow h-100">
+            <img
+              src="https://m.media-amazon.com/images/I/91bYsX41DVL.jpg"
+              class="card-img-top"
+              alt="Atomic Habits" />
+            <div class="card-body text-center">
+              <h5 class="card-title">Atomic Habits</h5>
+              <p class="card-text">
+                دليل عملي لبناء عادات جيدة والتخلص من السيئة.
+              </p>
+              <button class="btn btn-primary">عرض التفاصيل</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- الكتاب الثاني -->
+        <div class="col-md-3">
+          <div class="card shadow h-100">
+            <img
+              src="https://m.media-amazon.com/images/I/81bsw6fnUiL.jpg"
+              class="card-img-top"
+              alt="Rich Dad Poor Dad" />
+            <div class="card-body text-center">
+              <h5 class="card-title">Rich Dad Poor Dad</h5>
+              <p class="card-text">أشهر كتب الثقافة المالية وتعلم الاستثمار.</p>
+              <button class="btn btn-primary">عرض التفاصيل</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- الكتاب الثالث -->
+        <div class="col-md-3">
+          <div class="card shadow h-100">
+            <img
+              src="https://m.media-amazon.com/images/I/71t4GuxLCuL.jpg"
+              class="card-img-top"
+              alt="The Subtle Art of Not Giving a F*ck" />
+            <div class="card-body text-center">
+              <h5 class="card-title">The Subtle Art</h5>
+              <p class="card-text">فن تجاهل الأمور التافهة والعيش بتركيز.</p>
+              <button class="btn btn-primary">عرض التفاصيل</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- الكتاب الرابع -->
+
+        <div class="col-md-3">
+          <div class="card shadow h-100">
+            <img
+              src="https://m.media-amazon.com/images/I/81eB+7+CkUL.jpg"
+              class="card-img-top"
+              alt="Atomic Habits" />
+            <div class="card-body text-center">
+              <h5 class="card-title">Atomic Habits</h5>
+              <p class="card-text">
+                دليل عملي لتطوير العادات اليومية الصغيرة التي تصنع فرقاً كبيراً
+                في حياتك.
+              </p>
+              <button class="btn btn-primary">عرض التفاصيل</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card shadow h-100">
+            <img
+              src="https://m.media-amazon.com/images/I/91bYsX41DVL.jpg"
+              class="card-img-top"
+              alt="Atomic Habits" />
+            <div class="card-body text-center">
+              <h5 class="card-title">Atomic Habits</h5>
+              <p class="card-text">
+                دليل عملي لبناء عادات جيدة والتخلص من السيئة.
+              </p>
+              <button class="btn btn-primary">عرض التفاصيل</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- الكتاب الثاني -->
+        <div class="col-md-3">
+          <div class="card shadow h-100">
+            <img
+              src="https://m.media-amazon.com/images/I/81bsw6fnUiL.jpg"
+              class="card-img-top"
+              alt="Rich Dad Poor Dad" />
+            <div class="card-body text-center">
+              <h5 class="card-title">Rich Dad Poor Dad</h5>
+              <p class="card-text">أشهر كتب الثقافة المالية وتعلم الاستثمار.</p>
+              <button class="btn btn-primary">عرض التفاصيل</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- الكتاب الثالث -->
+        <div class="col-md-3">
+          <div class="card shadow h-100">
+            <img
+              src="https://m.media-amazon.com/images/I/71t4GuxLCuL.jpg"
+              class="card-img-top"
+              alt="The Subtle Art of Not Giving a F*ck" />
+            <div class="card-body text-center">
+              <h5 class="card-title">The Subtle Art</h5>
+              <p class="card-text">فن تجاهل الأمور التافهة والعيش بتركيز.</p>
+              <button class="btn btn-primary">عرض التفاصيل</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- الكتاب الرابع -->
+
+        <div class="col-md-3">
+          <div class="card shadow h-100">
+            <img
+              src="https://m.media-amazon.com/images/I/81eB+7+CkUL.jpg"
+              class="card-img-top"
+              alt="Atomic Habits" />
+            <div class="card-body text-center">
+              <h5 class="card-title">Atomic Habits</h5>
+              <p class="card-text">
+                دليل عملي لتطوير العادات اليومية الصغيرة التي تصنع فرقاً كبيراً
+                في حياتك.
+              </p>
+              <button class="btn btn-primary">عرض التفاصيل</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- ====== العمود الجانبي (Aside) ====== -->
+    <aside class="container my-5">
+      <h3>كتب مقترحة</h3>
+      <ul>
+        <li>📖 كتاب تطوير الذات</li>
+        <li>📖 رواية مشهورة</li>
+        <li>📖 كتاب تعلم البرمجة</li>
+      </ul>
+    </aside>
+
+    <!-- ====== الفوتر ====== -->
+    <footer class="bg-dark text-white text-center p-3 mt-5">
+      <p>© 2025 جميع الحقوق محفوظة - المكتبة الإلكترونية</p>
+      <div>
+        <a href="#" class="text-white me-3"><i class="fab fa-facebook"></i></a>
+        <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+        <a href="#" class="text-white me-3"><i class="fab fa-instagram"></i></a>
+      </div>
+    </footer>
+
+    <!-- JS -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/main.js"></script>
+  </body>
+</html>

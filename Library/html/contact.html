@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تواصل معنا</title>
+  <!-- CSS -->
+  <link rel="stylesheet" href="../css/contact.css">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+</head>
+<body>
+
+  <!-- ====== الهيدر ====== -->
+  <header class="p-3 bg-dark text-white">
+    <div class="container d-flex justify-content-between align-items-center">
+      <h1 class="logo">📩 تواصل معنا</h1>
+      <a href="index.html" class="btn btn-warning">الصفحة الرئيسية</a>
+    </div>
+  </header>
+
+  <!-- ====== المحتوى ====== -->
+  <main class="container my-5">
+    <h2 class="mb-4">أرسل لنا رسالة</h2>
+    <form id="contactForm" class="shadow p-4 bg-white rounded">
+      <div class="mb-3">
+        <label for="name" class="form-label">الاسم الكامل</label>
+        <input type="text" class="form-control" id="name" placeholder="أدخل اسمك">
+      </div>
+      <div class="mb-3">
+        <label for="email" class="form-label">البريد الإلكتروني</label>
+        <input type="email" class="form-control" id="email" placeholder="example@mail.com">
+      </div>
+      <div class="mb-3">
+        <label for="message" class="form-label">الرسالة</label>
+        <textarea class="form-control" id="message" rows="4" placeholder="اكتب رسالتك هنا..."></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary w-100">إرسال</button>
+    </form>
+  </main>
+
+  <!-- ====== الفوتر ====== -->
+  <footer class="bg-dark text-white text-center p-3 mt-5">
+    <p>© 2025 جميع الحقوق محفوظة - المكتبة الإلكترونية</p>
+  </footer>
+
+  <!-- JS -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../js/contact.js"></script>
+</body>
+</html>
